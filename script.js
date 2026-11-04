@@ -1,5 +1,6 @@
 
 let postsArray = [
+[ "posts/2026-11-04-thought-no.-27.html" ],
 [ "posts/2026-10-30-thought-no.-26.html" ],
 [ "posts/2026-10-27-thought-no.-25.html" ],
 [ "posts/2026-10-26-thought-no.-24.html" ],
